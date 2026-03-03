@@ -28,8 +28,8 @@ const VocabTable: React.FC<{ items: VocabItem[], colorTheme: string }> = ({ item
         <thead className={`${colorTheme} text-white`}>
           <tr>
             <th className="px-6 py-4 font-bold uppercase text-xs tracking-wider">Từ vựng (Word)</th>
-            <th className="px-6 py-4 font-bold uppercase text-xs tracking-wider">IPA & Loại từ</th>
-            <th className="px-6 py-4 font-bold uppercase text-xs tracking-wider">Phân tích & Ngữ cảnh</th>
+            <th className="px-6 py-4 font-bold uppercase text-xs tracking-wider">Phát âm & Loại từ</th>
+            <th className="px-6 py-4 font-bold uppercase text-xs tracking-wider">Nghĩa & Ví dụ</th>
           </tr>
         </thead>
         <tbody className="divide-y divide-gray-100">
@@ -148,10 +148,10 @@ const PhoneticCard: React.FC<{ pair: string, words: string[], tip: string }> = (
 // --- DATA CONTENT BASED ON REPORT ---
 
 const unit7Vocab: VocabItem[] = [
-  { word: "Natural Wonder", ipa: "/ˌnætʃrəl ˈwʌndər/ (n)", meaning: "<strong>Kỳ quan thiên nhiên</strong>. Địa điểm có vẻ đẹp tự nhiên đặc biệt.<br/><em class='text-xs text-gray-500'>Collocation: Visit a natural wonder.</em>" },
+  { word: "Natural Wonder", ipa: "/ˌnætʃrəl ˈwʌndər/ (n)", meaning: "<strong>Kỳ quan thiên nhiên</strong>. Địa điểm có vẻ đẹp tự nhiên đặc biệt.<br/><em class='text-xs text-gray-500'>Hay đi với: Visit a natural wonder.</em>" },
   { word: "Limestone", ipa: "/ˈlaɪmstəʊn/ (n)", meaning: "<strong>Đá vôi</strong>. Thành phần chính tạo nên các hang động và đảo đá.<br/><em class='text-xs text-gray-500'>Ví dụ: Limestone islands (Vịnh Hạ Long).</em>" },
-  { word: "Heritage", ipa: "/ˈherɪtɪdʒ/ (n)", meaning: "<strong>Di sản</strong>. Giá trị văn hóa/tự nhiên được lưu truyền.<br/><em class='text-xs text-gray-500'>Collocation: World Heritage Site.</em>" },
-  { word: "Explore", ipa: "/ɪkˈsplɔː(r)/ (v)", meaning: "<strong>Thám hiểm, khám phá</strong> (tìm hiểu nơi lạ).<br/><em class='text-xs text-gray-500'>Khác với 'Travel'. Family: Exploration (n).</em>" },
+  { word: "Heritage", ipa: "/ˈherɪtɪdʒ/ (n)", meaning: "<strong>Di sản</strong>. Giá trị văn hóa/tự nhiên được lưu truyền.<br/><em class='text-xs text-gray-500'>Hay đi với: World Heritage Site.</em>" },
+  { word: "Explore", ipa: "/ɪkˈsplɔː(r)/ (v)", meaning: "<strong>Thám hiểm, khám phá</strong> (tìm hiểu nơi lạ).<br/><em class='text-xs text-gray-500'>Khác với 'Travel'. Từ liên quan: Exploration (n) = sự khám phá.</em>" },
   { word: "Breathtaking", ipa: "/ˈbreθteɪkɪŋ/ (adj)", meaning: "<strong>Đẹp đến nghẹt thở</strong>. (Mức độ mạnh hơn 'Beautiful').<br/><em class='text-xs text-gray-500'>Đồng nghĩa: Magnificent, Stunning.</em>" },
   { word: "Sustainable", ipa: "/səˈsteɪnəbl/ (adj)", meaning: "<strong>Bền vững</strong>. Không gây hại cho tương lai.<br/><em class='text-xs text-gray-500'>Ví dụ: Sustainable tourism.</em>" },
   { word: "Magnificent", ipa: "/mæɡˈnɪfɪsnt/ (adj)", meaning: "<strong>Tráng lệ, nguy nga</strong>. Thường dùng cho núi non, cung điện.<br/><em class='text-xs text-gray-500'>Đồng nghĩa: Impressive.</em>" },
@@ -159,7 +159,7 @@ const unit7Vocab: VocabItem[] = [
 
 const unit8Vocab: VocabItem[] = [
   { word: "Ecotourism", ipa: "/ˈiːkəʊtʊərɪzəm/ (n)", meaning: "<strong>Du lịch sinh thái</strong>. Hướng tới bảo tồn tự nhiên.<br/><em class='text-xs text-gray-500'>Kết nối chủ đề bảo vệ môi trường Unit 7.</em>" },
-  { word: "Itinerary", ipa: "/aɪˈtɪnərəri/ (n)", meaning: "<strong>Lịch trình chi tiết</strong> (ngày giờ, địa điểm).<br/><em class='text-xs text-gray-500'>Collocation: Plan an itinerary.</em>" },
+  { word: "Itinerary", ipa: "/aɪˈtɪnərəri/ (n)", meaning: "<strong>Lịch trình chi tiết</strong> (ngày giờ, địa điểm).<br/><em class='text-xs text-gray-500'>Hay đi với: Plan an itinerary.</em>" },
   { word: "Expedition", ipa: "/ˌekspəˈdɪʃn/ (n)", meaning: "<strong>Cuộc thám hiểm</strong>. Hành trình có mục đích cụ thể (khoa học), vất vả hơn tour thường." },
   { word: "Package Holiday", ipa: "/ˈpækɪdʒ hɒlədeɪ/ (n)", meaning: "<strong>Kỳ nghỉ trọn gói</strong>. Bao gồm vé, khách sạn, ăn uống.<br/><em class='text-xs text-gray-500'>Đối lập: Self-guided tour (Tour tự túc).</em>" },
   { word: "Affordable", ipa: "/əˈfɔːdəbl/ (adj)", meaning: "<strong>Giá cả phải chăng</strong>. Có khả năng chi trả được.<br/><em class='text-xs text-gray-500'>Đồng nghĩa: Reasonable price.</em>" },
@@ -183,7 +183,7 @@ const unit8Exercises: ExerciseItem[] = [
 
 const unit9Vocab: VocabItem[] = [
   { word: "Bilingual", ipa: "/baɪˈlɪŋɡwəl/ (adj)", meaning: "<strong>Song ngữ</strong>. Nói được 2 ngôn ngữ.<br/><em class='text-xs text-gray-500'>Ví dụ: bilingual education.</em>" },
-  { word: "Fluent", ipa: "/ˈfluːənt/ (adj)", meaning: "<strong>Lưu loát, thông thạo</strong>.<br/><em class='text-xs text-gray-500'>Collocation: fluent in English. Noun: fluency.</em>" },
+  { word: "Fluent", ipa: "/ˈfluːənt/ (adj)", meaning: "<strong>Lưu loát, thông thạo</strong>.<br/><em class='text-xs text-gray-500'>Hay đi với: fluent in English. Danh từ: fluency = sự lưu loát.</em>" },
   { word: "First Language", ipa: "/fɜːst ˈlæŋɡwɪdʒ/ (n)", meaning: "<strong>Tiếng mẹ đẻ</strong> (= mother tongue).<br/><em class='text-xs text-gray-500'>So sánh: Second language (ngôn ngữ thứ hai).</em>" },
   { word: "Official Language", ipa: "/əˈfɪʃl ˈlæŋɡwɪdʒ/ (n)", meaning: "<strong>Ngôn ngữ chính thức</strong>. Được chính phủ công nhận.<br/><em class='text-xs text-gray-500'>Ví dụ: English is the official language of many countries.</em>" },
   { word: "Variety", ipa: "/vəˈraɪəti/ (n)", meaning: "<strong>Biến thể</strong> (của ngôn ngữ).<br/><em class='text-xs text-gray-500'>Ví dụ: There are many varieties of English worldwide.</em>" },
@@ -293,7 +293,7 @@ export const lessons: Lesson[] = [
         </div>
 
         <GrammarBox
-          title="Quy tắc chuyển đổi (Backshifting)"
+          title="Quy tắc LÙI THÌ (quan trọng nhất!)"
           color="bg-indigo-600"
           rule={
             <div className="space-y-2 text-sm md:text-base">
@@ -346,7 +346,7 @@ export const lessons: Lesson[] = [
     color: "from-indigo-500 to-purple-500",
     content: (
       <div>
-        <h2 className="text-2xl font-bold text-indigo-800 mb-6">Cụm phụ âm (Clusters)</h2>
+        <h2 className="text-2xl font-bold text-indigo-800 mb-6">Cách đọc âm /sl/ và /sn/</h2>
         <div className="grid md:grid-cols-2 gap-6">
           <PhoneticCard
             pair="/sl/"
@@ -444,7 +444,7 @@ export const lessons: Lesson[] = [
     color: "from-red-500 to-rose-600",
     content: (
       <div>
-        <h2 className="text-2xl font-bold text-rose-800 mb-6">Quy tắc trọng âm áp chót (Penultimate Rule)</h2>
+        <h2 className="text-2xl font-bold text-rose-800 mb-6">Quy tắc: Nhấn âm TRƯỚC đuôi -ic / -ious</h2>
         <div className="bg-rose-50 p-4 rounded-xl mb-6 text-rose-800">
           Quy tắc: Đối với từ kết thúc bằng đuôi <strong>-ic</strong> hoặc <strong>-ious</strong>, trọng âm luôn rơi vào âm tiết <strong>ngay trước</strong> nó.
         </div>

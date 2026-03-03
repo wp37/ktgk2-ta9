@@ -12,11 +12,11 @@ const QuizSection: React.FC<QuizSectionProps> = ({ questions }) => {
     const [state, setState] = useState<QuizState>('idle');
     const [current, setCurrent] = useState(0);
     const [answers, setAnswers] = useState<Record<number, number>>({});
-    const [timeLeft, setTimeLeft] = useState(30 * 60);
+    const [timeLeft, setTimeLeft] = useState(40 * 60);
     const [showExplanations, setShowExplanations] = useState(false);
 
     const totalQ = questions.length;
-    const QUIZ_TIME = 30 * 60;
+    const QUIZ_TIME = 40 * 60;
 
     useEffect(() => {
         if (state !== 'active') return;
@@ -63,7 +63,7 @@ const QuizSection: React.FC<QuizSectionProps> = ({ questions }) => {
                         <span className="text-4xl">📝</span>
                     </div>
                     <h2 className="text-2xl font-bold text-white mb-2">Kiểm tra Giữa kỳ 2</h2>
-                    <p className="text-indigo-100">{totalQ} câu hỏi • 30 phút</p>
+                    <p className="text-indigo-100">{totalQ} câu hỏi • 40 phút</p>
                 </div>
                 <div className="p-8">
                     <div className="grid grid-cols-3 gap-4 mb-6">
@@ -74,7 +74,7 @@ const QuizSection: React.FC<QuizSectionProps> = ({ questions }) => {
                         </div>
                         <div className="text-center p-4 bg-purple-50 rounded-2xl">
                             <div className="text-2xl mb-1">⏱️</div>
-                            <div className="text-2xl font-bold text-purple-600">30</div>
+                            <div className="text-2xl font-bold text-purple-600">40</div>
                             <div className="text-xs text-gray-500">Phút</div>
                         </div>
                         <div className="text-center p-4 bg-pink-50 rounded-2xl">
@@ -226,8 +226,8 @@ const QuizSection: React.FC<QuizSectionProps> = ({ questions }) => {
                                 key={i}
                                 onClick={() => selectAnswer(current, i)}
                                 className={`w-full p-4 text-left rounded-xl border-2 flex items-center gap-4 transition-all duration-200 ${answers[current] === i
-                                        ? 'bg-gradient-to-r from-indigo-500 to-purple-500 text-white border-transparent shadow-lg'
-                                        : 'border-gray-200 bg-white hover:border-indigo-400 hover:bg-indigo-50 hover:translate-x-2'
+                                    ? 'bg-gradient-to-r from-indigo-500 to-purple-500 text-white border-transparent shadow-lg'
+                                    : 'border-gray-200 bg-white hover:border-indigo-400 hover:bg-indigo-50 hover:translate-x-2'
                                     }`}
                             >
                                 <span className={`flex-shrink-0 w-10 h-10 rounded-lg flex items-center justify-center font-bold ${answers[current] === i ? 'bg-white/20 text-white' : 'bg-gray-100 text-gray-600'
@@ -274,8 +274,8 @@ const QuizSection: React.FC<QuizSectionProps> = ({ questions }) => {
                             key={i}
                             onClick={() => setCurrent(i)}
                             className={`w-9 h-9 rounded-lg font-semibold text-sm border-2 transition-all ${i === current ? 'bg-indigo-600 text-white border-indigo-600'
-                                    : answers[i] !== undefined ? 'bg-emerald-500 text-white border-emerald-500'
-                                        : 'bg-white text-gray-600 border-gray-200 hover:border-indigo-400 hover:bg-indigo-50'
+                                : answers[i] !== undefined ? 'bg-emerald-500 text-white border-emerald-500'
+                                    : 'bg-white text-gray-600 border-gray-200 hover:border-indigo-400 hover:bg-indigo-50'
                                 }`}
                         >
                             {i + 1}

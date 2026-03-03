@@ -141,7 +141,7 @@ const App: React.FC = () => {
               </div>
               <div>
                 <h3 className="font-bold text-slate-800 text-lg">Thầy Võ Ngọc Tùng</h3>
-                <p className="text-slate-500 text-sm">Chuyên gia luyện thi & Phân tích ngữ pháp</p>
+                <p className="text-slate-500 text-sm">Giáo viên Tiếng Anh THCS</p>
               </div>
             </div>
             <a
@@ -164,8 +164,8 @@ const App: React.FC = () => {
             <button
               onClick={() => setTab('lessons')}
               className={`px-6 py-3 rounded-full font-semibold text-sm transition-all ${tab === 'lessons'
-                  ? 'bg-gradient-to-r from-cyan-600 to-blue-600 text-white shadow-lg shadow-cyan-200'
-                  : 'bg-white text-slate-600 hover:bg-slate-100 border border-slate-200'
+                ? 'bg-gradient-to-r from-cyan-600 to-blue-600 text-white shadow-lg shadow-cyan-200'
+                : 'bg-white text-slate-600 hover:bg-slate-100 border border-slate-200'
                 }`}
             >
               📚 Ôn tập bài học
@@ -173,8 +173,8 @@ const App: React.FC = () => {
             <button
               onClick={() => setTab('quiz')}
               className={`px-6 py-3 rounded-full font-semibold text-sm transition-all ${tab === 'quiz'
-                  ? 'bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-lg shadow-indigo-200'
-                  : 'bg-white text-slate-600 hover:bg-slate-100 border border-slate-200'
+                ? 'bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-lg shadow-indigo-200'
+                : 'bg-white text-slate-600 hover:bg-slate-100 border border-slate-200'
                 }`}
             >
               📝 Quiz 40 câu
@@ -259,7 +259,7 @@ const App: React.FC = () => {
               Global Success 9 - Ôn tập Giữa kỳ 2
             </h4>
             <p className="text-slate-400 max-w-lg mx-auto">
-              Unit 7, 8, 9 & Review 3. Biên soạn dựa trên phân tích từ vựng, cú pháp và ngữ dụng học ứng dụng.
+              Biên soạn bám sát SGK Global Success 9, phù hợp học sinh trung bình.
             </p>
           </div>
           <div className="flex justify-center gap-6 mb-10">
